@@ -1,0 +1,27 @@
+# ---- DATABASE ----
+sqlalchemy          # ORM and SQL toolkit — lets pandas talk to PostgreSQL
+psycopg2-binary     # PostgreSQL driver required by SQLAlchemy
+
+# ---- DATA MANIPULATION & ANALYSIS ----
+pandas
+numpy
+openpyxl        # Required for reading/writing Excel (.xlsx) files
+
+# ---- DATA VISUALIZATION ----
+matplotlib
+seaborn
+plotly          # Excellent for interactive charts in VS Code
+
+# ---- MACHINE LEARNING & STATS (Optional but standard) ----
+scikit-learn
+scipy
+statsmodels
+
+# ---- JUPYTER & VS CODE INTEGRATION ----
+ipykernel       # Allows VS Code to run your local Python environment as a Jupyter kernel
+ipywidgets      # Enables interactive widgets in VS Code notebooks
+
+# ---- CODE QUALITY & ENVIRONMENT ----
+python-dotenv   # To securely load environment variables/API keys
+black           # Code formatter to maintain professional code standards
+flake8          # Linter to catch bugs and style issues early
